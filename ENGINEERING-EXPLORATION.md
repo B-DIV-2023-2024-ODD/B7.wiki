@@ -22,3 +22,23 @@ table 1: Quewston and Answer:
 |13|what should be the weight of the machine|2kgs| | |yes|
 |14|what type of data analyzing you want|i want analyzing environment data and i want LPG leakage analyzing data| |yes| |
 |15|what type of safty measure do you want | automatic window closure in emergency situations and ensuring adequate ventilation| |yes| |
+## 1.2 Basic survey and requirments
+|Sl.no |observation from survey | requirments|
+|-----|--------------------------|-----------|
+|1|efficiency|smooth sliding|
+|2|work time |must work throughout the year|
+|3|weight of the model|2kgs|
+|4|cost|3000|
+|5|power source|5-12V|
+|6|designe of the window|retangular|
+## 1.3 clients objective 
+|Sl.no | objective|
+|-------|----------|
+|1|machine should be semiautomatic|
+|2|machine should work for longer period of time|
+|3|machine should be budget friendly |
+|4|machine should be user friendly |
+|5|machine should be safe to use |
+|6|machine should be replacable |
+
+
