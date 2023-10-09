@@ -3,7 +3,7 @@
 A houses/industries require a smart window system which operates autonomously
 based on environment and LPG leakage conditions
 ## 1.1 QUESTION AND ANSWER
-table 1: Quewston and Answer:
+                                                            table 1: Question and Answer:
 
 |Sl.no |Question |Answer |Objective |Function |Constrains|
 |----|--------|------|----------|--------|----------|
