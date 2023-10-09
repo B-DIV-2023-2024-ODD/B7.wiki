@@ -14,7 +14,8 @@
 |11| opening and closing mechanism |
 |12| manual control interface |
 |13| notifying users |
-|14|determining window stae |
+|14|determining window state |
 |15|provides an smart window operation |
 |16| obstacle sensing |
 ## 3.3 Function tree 
+
