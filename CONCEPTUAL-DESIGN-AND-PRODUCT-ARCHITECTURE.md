@@ -21,6 +21,11 @@
 
 ![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/db03417a-d99d-451d-a72a-7822d3243e26)
 
+## 3.4 function clustering
+
+![FUNCTION CLUSTRING](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/3c2cb140-c79d-424d-9418-9ac4b8d56e0d)
+
+
 ## 3.4 SUB FUNCTION IDENTIFIED
  1.Sensing and detection
 
