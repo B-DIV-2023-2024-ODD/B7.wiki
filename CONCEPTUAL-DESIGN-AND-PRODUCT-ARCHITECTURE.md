@@ -17,11 +17,11 @@
 |14|determining window state |
 |15|provides an smart window operation |
 |16| obstacle sensing |
-## 3.3 Function tree 
+## 3.2 Function tree 
 
 ![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/db03417a-d99d-451d-a72a-7822d3243e26)
 
-## 3.4 function clustering
+## 3.3 function clustering
 
 ![FUNCTION CLUSTRING](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/3c2cb140-c79d-424d-9418-9ac4b8d56e0d)
 
@@ -63,6 +63,18 @@
 | | |![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/d0c194b1-e0bd-45fc-98bb-427fdc569c8f)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/e8a427f1-cb06-4a42-aa7d-0aafe00a113a)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/4849bddf-bf60-4f22-be83-e3f7a1f83c52)|
 |14|MECHANISM OF OPENING AND CLOSING|HYDRAULIC DOOR PULLER|GEAR MECHANISM|PULLY MECHANISM|
 | | |![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/3121ceca-7750-4d1c-9c55-1ef7b1410940)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/f1087231-113c-4b7f-9aa5-12d2650d2c8c)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/298704ea-3cde-4737-9480-946c0801d178)|
+## 3.6 CONCEPT GENERATION
+### CONCEPT 1
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/a46fab74-3c3a-43f6-8aaf-552df2b8386c)
+### CONCEPT 2
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/50ce3ae6-4268-4651-ac76-8335aee44459)
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/8e9d32de-413c-4803-b435-4b11ce98484f)
+### CONCEPT 3
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/61e89726-87d5-4aaa-a560-215fc5592ecb)
+### CONCEPT 4
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/ed5b7327-3557-4be5-a3fe-feedfef409c5)
+
+
 
 
 
