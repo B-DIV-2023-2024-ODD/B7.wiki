@@ -33,3 +33,11 @@
 ||SCORE(+)||119|93|82|
 ||SCORE(-)||19|51|23|
 ||TOTAL||100|42|59|
+# TASK.3 JUSTIFICATION FOR THE SCORES GIVEN
+|Design no |Objective| Score Allocated| Justification for the score|
+|----------|---------|----------------|----------------------------|
+|1|Power consumption|||
+||Easy to use|||
+||Portability|||
+||Maintainence|||
+||Cost|||
