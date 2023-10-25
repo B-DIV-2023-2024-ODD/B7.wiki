@@ -56,3 +56,10 @@
 ||Portability|||
 ||Maintainence|||
 ||Cost|||
+## ACTIVITY 2.2 SUBSYSTEM LIST
+|SL.NO |Subsystem|
+|------|---------|
+|1|  |
+|2|  |
+|3|  |
+|4|  |
