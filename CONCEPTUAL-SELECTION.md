@@ -41,3 +41,18 @@
 ||Portability|||
 ||Maintainence|||
 ||Cost|||
+|2|Power consumption|||
+||Easy to use|||
+||Portability|||
+||Maintainence|||
+||Cost|||
+|3|Power consumption|||
+||Easy to use|||
+||Portability|||
+||Maintainence|||
+||Cost|||
+|4|Power consumption|||
+||Easy to use|||
+||Portability|||
+||Maintainence|||
+||Cost|||
