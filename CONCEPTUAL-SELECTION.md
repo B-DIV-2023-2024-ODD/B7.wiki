@@ -63,3 +63,9 @@
 |2|  |
 |3|  |
 |4|  |
+# ACTIVITY 3 INTERACTION DETAILS
+|Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
+|-----------|-----------|-----------|-----------|
+|Spatial|   |   |   |
+|Data|   |    |    |
+|Material|   |   |   |
