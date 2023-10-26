@@ -54,7 +54,7 @@
 |9|MOTOR TYPE |DC GEARED|SERVO MOTOR|STEPPER|
 | | |![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/ef2583ee-bc17-446b-b3be-6d76bd72f8bc)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/069d4716-642f-453b-9bf1-0e097e5cb2d5)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/7346f217-d576-44ac-9af8-15373530a7a6)|
 |10|RACK MATERIAL|IRON|PLASTIC|FIBRE|
-| | |![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/26c13f2d-d1d5-4b2b-a7e6-f11094c3070b)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/57aaa1d4-9d0b-411b-bcf5-930d81966cb7)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/2726d5ff-f321-4366-82e6-d455deefdfea)|
+| | |![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/a97c9867-2835-44f9-b330-6996842c9d67)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/57aaa1d4-9d0b-411b-bcf5-930d81966cb7)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/2726d5ff-f321-4366-82e6-d455deefdfea)|
 |11|BASE MATERIAL|RECTANGULAR|FLAT ROUND|TWO PARALELL BASE|
 | | |![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/d185437b-d33b-46be-95a1-9581fcc753e4)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/606242e4-77fa-4639-9fb4-610df52a904c)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/d5323fa9-395c-415f-a316-d85ecbdf7fc6)|
 |12|WINDOW GLASS MATERIAL|GLASS|PLASTIC|PLASTIC COATED GLASS|
