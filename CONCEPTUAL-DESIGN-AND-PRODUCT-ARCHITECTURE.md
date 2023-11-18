@@ -1,4 +1,5 @@
-# 3.1 Establishing Functions 
+# 3.1 Establishing Functions
+                 table:1 establishing functions 
 |Sl No | Function |
 |------|----------|
 |1 | sliding system |
