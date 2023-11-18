@@ -59,8 +59,8 @@
 ## ACTIVITY 2.2 SUBSYSTEM LIST
 |SL.NO |Subsystem|
 |------|---------|
-|1|  |
-|2|  |
+|1|SAFETY UNIT  |
+|2|INTERFACE UNIT  |
 |3|  |
 |4|  |
 # ACTIVITY 3 INTERACTION DETAILS
