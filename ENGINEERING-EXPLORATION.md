@@ -3,6 +3,7 @@
 A houses/industries require a smart window system which operates autonomously
 based on environment and LPG leakage conditions
 ## 1.1 QUESTION AND ANSWER
+                                      table:1 question and answers
 
 |Sl.no |Question |Answer |Objective |Function |Constrains|
 |----|--------|------|----------|--------|----------|
@@ -22,6 +23,7 @@ based on environment and LPG leakage conditions
 |14|what type of data analyzing you want|i want analyzing environment data and i want LPG leakage analyzing data| |yes| |
 |15|what type of safty measure do you want | automatic window closure in emergency situations and ensuring adequate ventilation| |yes| |
 ## 1.2 Basic survey and requirments
+               table:2 observation from survey
 |Sl.no |observation from survey | requirments|
 |-----|--------------------------|-----------|
 |1|efficiency|smooth sliding|
@@ -31,6 +33,7 @@ based on environment and LPG leakage conditions
 |5|power source|5-12V|
 |6|designe of the window|retangular|
 ## 1.3 clients objective 
+             table:3 clients objective
 |Sl.no | objective|
 |-------|----------|
 |1|machine should be semiautomatic|
@@ -41,7 +44,8 @@ based on environment and LPG leakage conditions
 |6|machine should be replacable |
 ## 2.1 Problem Definition 
 Design a semiautomatic which operates autonomously based on environmental and LPG leak conditions that can be used in house and is easy to maintain the machine should work for longer period of time it should be easy to use the model should be budget friendly and safe to use and parts of the machine should be replacable.
-## 1.4 Identifying the Constraints 
+## 1.4 Identifying the Constraints
+            table:5 identifiying the constrains 
 |SL NO| Constraints | 
 |-----|-------------|
 |1| Dimensions should be 60*60|
@@ -53,6 +57,7 @@ Design a semiautomatic which operates autonomously based on environmental and LP
 ## 2.2 Problem Definition 
 Design a semiautomatic which operates autonomously based on environmental and LPG leak conditions that can be used in house and is easy to maintain the machine should work for longer period of time it should be easy to use the model should be budget friendly and safe to use and parts of the machine should be replacable.it should work long period of time and must be user friendly and should notify when the window is opening or closing it should be able to work with power supply of 5-12V and it should not exceed the dimension of 60*60 and it must light weight the budget should be within 3000.
 ## 1.5 Establishing Functions 
+            table:6 establishing functions
 |SL nO | Functions |
 |------|-----------|
 |1| sensing |
