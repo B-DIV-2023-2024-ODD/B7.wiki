@@ -17,22 +17,22 @@
 # TASK.2 PUGH CHART
 |SLNO| OBJECTIVES | WEIGHTS |CONCEPT 1| CONCEPT 2| CONCEPT 3|CONCEPT 4|
 |----|------------|---------|---------|----------|----------|---------|
-|01|Safety|10|++|+|+|
-|02|Low Maintainance|08|++|++|+|
-|03|Ease to use|09|-|+|+
-|04|Sensing|07|+|+|-|
-|05|Security|09|+|++|+|
-|06|Automated operations|08|++|+|-|
-|06|Portable|09|+|++|+|
-|07|Reability|08|+|--|-|
-|08|Remote Control|07|++|+|+|
-|09|Adaptibility|08|+|-|+|
-|10|Energy Efficiency|10|-|-|+|
-|11|Use Of Standards parts|07|+|-|+|
-|12|Cost|05|+|--|+|
-||SCORE(+)||119|93|82|
-||SCORE(-)||19|51|23|
-||TOTAL||100|42|59|
+|01|Safety|10|++|++|+|
+|02|Low Maintainance|08|+|++|-|
+|03|Ease to use|09|+|++|+|
+|04|Sensing|07|+|++|+|
+|05|Security|09|-|+|-|
+|06|Automated operations|08|+|+|-|
+|06|Portable|09|--|++|+|
+|07|Reability|08|-|+|-|
+|08|Remote Control|07|+|+|+|
+|09|Adaptibility|08|+|+|+|
+|10|Energy Efficiency|10|++|++|+|
+|11|Use Of Standards parts|07|+|++|+|
+|12|Cost|05|+|++|+|
+||SCORE(+)||12|21|9|
+||SCORE(-)||6|0|5|
+||TOTAL||6|21|4|
 # TASK.3 JUSTIFICATION FOR THE SCORES GIVEN
 |Design no |Objective| Score Allocated| Justification for the score|
 |----------|---------|----------------|----------------------------|
