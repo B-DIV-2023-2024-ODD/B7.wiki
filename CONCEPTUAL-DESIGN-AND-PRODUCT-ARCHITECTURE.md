@@ -58,8 +58,8 @@
 | | |![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/4fda13c7-3708-44cc-89ae-cb4f05e4bdc5)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/9b36357f-fc99-4c5a-b091-f4d235f578cd)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/36b53115-2123-4724-902a-12c469e208ad)|
 |11|WINDOW GLASS MATERIAL|GLASS|PLASTIC|PLASTIC COATED GLASS|
 | | |![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/7d8f5863-3b2d-4c01-95b1-a349b23f27db)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/e8185e7c-936b-4e92-bcdf-01e5b414a728)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/ec9ad47f-6df7-4a5b-8248-f63ed46ebdd8)|
-|12|WINDOW MATERIAL|ALLUMINIUM|WOOD|STAINLESS STEEL|
-| | |![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/b1c83c0d-ee18-4733-81fd-9320be939d73)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/38d0a117-4424-49ca-ab83-6ff427f90909)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/62adb2d8-de3c-4f2b-ab65-7fd83d7cea5b)|
+|12|WINDOW MATERIAL|ACRYLIC SHEET|WOOD|STAINLESS STEEL|
+| | |![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/6231f81d-9661-418b-9c88-82aa0933f596)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/38d0a117-4424-49ca-ab83-6ff427f90909)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/62adb2d8-de3c-4f2b-ab65-7fd83d7cea5b)|
 |13|MECHANISM OF OPENING AND CLOSING|LEAD SCREW|GEAR MECHANISM|PULLY MECHANISM|
 | | |![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/e6ff1faf-e458-46f3-a7c5-3209d6d81e1d)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/f1087231-113c-4b7f-9aa5-12d2650d2c8c)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/298704ea-3cde-4737-9480-946c0801d178)|
 ## 3.6 CONCEPT GENERATION
