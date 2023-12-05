@@ -64,8 +64,11 @@
 | | |![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/3121ceca-7750-4d1c-9c55-1ef7b1410940)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/f1087231-113c-4b7f-9aa5-12d2650d2c8c)|![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/298704ea-3cde-4737-9480-946c0801d178)|
 ## 3.6 CONCEPT GENERATION
 ### CONCEPT 1
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/9fd1845c-1920-4f78-9fe3-3fde7406306a)
 
 ### CONCEPT 2
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/746284b0-479b-410d-a271-9a1e1b4b0cc0)
+
 
 ### CONCEPT 3
 
