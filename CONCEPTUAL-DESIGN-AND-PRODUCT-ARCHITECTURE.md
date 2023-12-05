@@ -69,7 +69,6 @@
 ### CONCEPT 2
 ![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/746284b0-479b-410d-a271-9a1e1b4b0cc0)
 
-
 ### CONCEPT 3
 
 ### CONCEPT 4
