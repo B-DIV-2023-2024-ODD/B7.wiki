@@ -1,3 +1,9 @@
+# SLIDING WINDOW
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/a0ee6297-3180-4bdd-a153-48fe0f6dde52)
+# FRONT VIEW
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/53ec39d1-42ca-4c71-96bb-a55a0ebed7cf)
+# BACK VIEW
+# SIDE VIEW
 
 
 # MECHANISM
@@ -14,4 +20,10 @@
 ![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/5fe0b4bd-8074-46c5-8bb1-b77ef37cfb4a)
 ![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/b2afc5d1-570b-4cc3-9e7e-8fb1eecd4ee1)
 ![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/256e700a-2881-44a7-bc05-7072d6541168)
+
+
+# CIRCUIT DIAGRAM
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/fb3585db-b3d6-451d-bfe0-e68d75c7687f)
+
+
 
