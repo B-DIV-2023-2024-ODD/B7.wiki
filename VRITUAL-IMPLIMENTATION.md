@@ -3,9 +3,9 @@
 # FRONT VIEW
 ![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/53ec39d1-42ca-4c71-96bb-a55a0ebed7cf)
 # BACK VIEW
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/7be57c6f-0430-4a3a-9d4a-65673ab9c1ae)
 # SIDE VIEW
-
-
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/7e1e750a-c3eb-4949-b79c-8ed76f7bc488)
 # MECHANISM
 ![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/cd4c50f6-6acd-4753-b033-fa8cbb015412)
 
