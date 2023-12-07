@@ -1,1 +1,115 @@
-S
+# GIVEN VALUES
+
+•  density of the acrylic sheet = 1.15gcm^-3
+
+•  density of the foam sheet = 0.015gcm^-3
+
+•  Mass of the dc motor = 170gm
+
+
+
+•  Length of the acrylic sheet = 457.2mm
+
+•  Breadth of the acrylic sheet = 304.8mm
+
+•  thickness of the acrylic sheet = 4mm
+
+•  Thickness of the window 10mm
+
+•  length of the window = 457.2mm
+
+•  Breadth if the window = 304.8mm
+
+•  Speed of the DC motor = 60rpm
+
+•  Length pf the foam sheet = 318.4mm
+
+•  Breadth of the foam sheet = 318.4mm
+
+•  Thickness of the foam sheet = 8mm
+
+# CALCULATION OF ACRYLIC SHEET
+
+ • Length of the acrylic sheet: 30
+
+ • Breadth of the acrylic sheet: 25
+
+ • Width of the acrylic sheet: 1
+
+## VOLUME
+
+ Length * Width * Height
+
+ 30 * 25 * 1
+
+ 750cm^3
+
+## MASS
+
+ Density * Volume
+
+ 1.15 * 750
+
+ 863g
+
+# CALCULATION OF FOAM SHEET
+
+  V= 30 * 30 * 0.8
+    
+  V= 720cm^3
+
+## MASS
+
+  MASS = DENSITY * VOLUME 
+
+   MASS = 0.015 * 720
+
+   MASS = 1.8KG
+
+# TOTAL MASS
+   
+  MASS OF ACRYLIC SHEET + MASS OF FOAM SHEET + MASS OF 1 MOTOR 
+ 
+  863 + 1.8 + 100
+
+  2.7 Kg
+
+ ## FORCE CALCULATION
+
+    F = umg
+
+    F =  0.40 * 2700 * 9.8
+      
+    F =  10.584kgm/s^2
+
+### FORCE IN NEWTON
+
+    FORCE * 9.8
+ 
+    10.584 * 9.8
+
+    103.72N
+
+# TORQUE
+
+ TORQUE = FORCE * RADIUS
+
+      T = 103.72 * 0.175
+
+      T = 18.151Nm
+
+CONSIDERING SAFETY FACTOR = 18.15 * 1.5 = 27.75 KG/cm
+
+CORRESPONDING EACH MOTOR RPM = 60rpm
+
+# POWER
+
+AURDINO VOLTAGE: 5V
+
+CURRENT = DC MOTOR*1
+
+CURRENT = 100mA
+
+POWER = V * I
+      = 5 * 100
+      =  500W
