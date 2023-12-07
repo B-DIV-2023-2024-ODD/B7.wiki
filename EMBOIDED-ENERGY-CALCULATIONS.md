@@ -1,1 +1,4 @@
-E
+| CONSUMABLE | LENGTH(m)   | WIDTH(m)      | THICKNESS(m)      | VOLUME(m^3)    | WEIGHT(kg)   | QUANTITY   |TOTAL WEIGHT(kg)  | TOTAL VOLUME(m^3)| UNIT EMBODIED ENERGY (MJ/KG)   | TOTAL EMBODIED ENERGY (MJ)  | 
+|---|-------|-------|-------|------------|--------------|---------------|------------|-----------|-----------|------------|
+|ACRYLIC SHEET |       |       |       |            |              |               |            |            |          |            |
+|FOAM SHEET       |       |        |       |            |             |                |            |             |         |            |
