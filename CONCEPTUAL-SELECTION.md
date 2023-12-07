@@ -36,33 +36,32 @@
 # TASK.3 JUSTIFICATION FOR THE SCORES GIVEN
 |Design no |Objective| Score Allocated| Justification for the score|
 |----------|---------|----------------|----------------------------|
-|1|Power consumption|||
-||Easy to use|||
-||Portability|||
-||Maintainence|||
-||Cost|||
-|2|Power consumption|||
-||Easy to use|||
-||Portability|||
-||Maintainence|||
-||Cost|||
-|3|Power consumption|||
-||Easy to use|||
-||Portability|||
-||Maintainence|||
-||Cost|||
-|4|Power consumption|||
-||Easy to use|||
-||Portability|||
-||Maintainence|||
-||Cost|||
+|1|Power consumption|+|high because of advanced features|
+||Easy to use|+|not that easy to use|
+||Portability|+|not that portable |
+||maintenance|+|high maintenance due to heavy parts|
+||Cost|+|high cost due to more no of materials and component use|
+|2|Power consumption|++|saving energy|
+||Easy to use|++| user friendly and saves users bill|
+||Portability|++|portable and compact design|
+||maintenance|++|low maintenance |
+||Cost|++|low cost|
+|3|Power consumption|+|moderate consumption|
+||Easy to use|-|yes it is easy to use|
+||Portability|-|portable and compact|
+||maintenance|-|moderate maintenance|
+||Cost|-|high cost|
+|4|Power consumption||datum|
+||Easy to use|0|datum|
+||Portability|0|datum|
+||maintenance|0|datum|
+||Cost|0|datum|
 ## ACTIVITY 2.2 SUBSYSTEM LIST
 |SL.NO |Subsystem|
 |------|---------|
 |1|SAFETY UNIT  |
 |2|INTERFACE UNIT  |
-|3|  |
-|4|  |
+
 # ACTIVITY 3 INTERACTION DETAILS
 |Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
 |-----------|-----------|-----------|-----------|
@@ -84,6 +83,6 @@
 
 |Subsystem 4|Subsystem 1|Subsystem 2|Subsystem 3|
 |-----------|-----------|-----------|-----------|
-|Spatial|   |   |   |
-|Data|   |    |    |
-|Material|   |   |   |
+|Spatial| 0  |  0 | 0  |
+|Data|  0 |  0  |   0 |
+|Material|  0 | 0  | 0  |
