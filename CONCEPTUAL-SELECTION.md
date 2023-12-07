@@ -61,7 +61,7 @@
 |------|---------|
 |1|SAFETY UNIT  |
 |2|INTERFACE UNIT  |
-
+|3|ALERT UNIT  |
 # ACTIVITY 3 INTERACTION DETAILS
 |Subsystem 1|Subsystem 2|Subsystem 3|Subsystem 4|
 |-----------|-----------|-----------|-----------|
@@ -86,3 +86,7 @@
 |Spatial| 0  |  0 | 0  |
 |Data|  0 |  0  |   0 |
 |Material|  0 | 0  | 0  |
+# PRODUCT ARCHITECTURE
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/42986ffb-b6a0-4d3c-aad9-5314863200a6)
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/f5e3d37f-019f-4367-a4f5-a01f5ad2a75e)
+
