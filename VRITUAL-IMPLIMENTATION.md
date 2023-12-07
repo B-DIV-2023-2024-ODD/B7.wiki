@@ -1,14 +1,4 @@
-# SLIDING WINDOW
-![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/1e23526b-f85f-44f6-a434-8d15563bd0ec)
 
-# FRONT VIEW OF WINDOW
-![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/e1b1d9f8-55aa-4868-af22-c68299f9eba6)
-
-# BACK VIEW OF WINDOW
-![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/75076956-a2e0-412b-af72-5637ff20df4f)
-
-# SIDE VIEW OF WINDOW
-![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/4c6a1828-98e9-44d7-bbf4-38e911bf7f35)
 
 # MECHANISM
 ![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/cd4c50f6-6acd-4753-b033-fa8cbb015412)
