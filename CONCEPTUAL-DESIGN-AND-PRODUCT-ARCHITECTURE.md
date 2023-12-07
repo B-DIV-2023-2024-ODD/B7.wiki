@@ -70,6 +70,9 @@
 ![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/746284b0-479b-410d-a271-9a1e1b4b0cc0)
 
 ### CONCEPT 3
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/6bb4ae1d-c318-4aa9-993a-9652d32fdc5e)
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/8a0fcf23-295e-40db-a9e8-11829ddf6a31)
+
 
 ### CONCEPT 4
 
