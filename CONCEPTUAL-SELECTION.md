@@ -86,6 +86,23 @@
 |Spatial| 0  |  0 | 0  |
 |Data|  0 |  0  |   0 |
 |Material|  0 | 0  | 0  |
+# IDENTIFICATION OF FUNCTION
+|SLNO| FUNCTIONS FROM USER PERSPECTIVE|| FUNCTIONS FROM DESIGNER PERSPECTIVE|
+|1|window should be energy efficientT|1| it will be semi automatic and have various sensors for safety and security persprctive|
+|2|It should provide good backup|2|it will be controled from smart phone |
+|3|It should be easy to use|3|it will regulate sunlight and will protect from uv rays|
+|4|It should be easy to maintain|4|it will automatically enclose the window in any hazardous situation|
+|5|It should be integrated with smart home devices|5|it will alert the user if any one leak or fire has bean caused by notifying the user|
+|6|It should be rugged and should work in all conditions|6|it can be used from any part of the world |
+||                                                      |7|establishing threshold for safety conditions|
+||                                                      |8|it will use rain sensor and will alert the user|
+||                                                      |9|it will also use humidity and temperature sensors |
+
+
+
+
+
+
 # PRODUCT ARCHITECTURE
 ![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/42986ffb-b6a0-4d3c-aad9-5314863200a6)
 ![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/f5e3d37f-019f-4367-a4f5-a01f5ad2a75e)
