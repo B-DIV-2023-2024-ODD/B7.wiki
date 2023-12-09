@@ -1,4 +1,4 @@
 | CONSUMABLE | LENGTH(m)   | WIDTH(m)      | THICKNESS(m)      | VOLUME(m^3)    | WEIGHT(kg)   | QUANTITY   |TOTAL WEIGHT(kg)  | TOTAL VOLUME(m^3)| UNIT EMBODIED ENERGY (MJ/KG)   | TOTAL EMBODIED ENERGY (MJ)  | 
 |---|-------|-------|-------|------------|--------------|---------------|------------|-----------|-----------|------------|
-|ACRYLIC SHEET |       |       |       |            |              |               |            |            |          |            |
-|FOAM SHEET       |       |        |       |            |             |                |            |             |         |            |
+|ACRYLIC SHEET |  0.3       |    0.3   |        0.01    |     9         |       0.101        | 2           |      0.202      |   9       |     117       |23.634
+|FOAM SHEET    |    0.3   |    0.3    |     0.008  |       7.2     |      1.058       |        1        |    1.058        |       7.2      |   85      |  89.93          |
