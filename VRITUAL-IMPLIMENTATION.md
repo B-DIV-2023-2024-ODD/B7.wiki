@@ -1,25 +1,23 @@
-# SLIDING WINDOW
-![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/a0ee6297-3180-4bdd-a153-48fe0f6dde52)
+
 # FRONT VIEW
-![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/53ec39d1-42ca-4c71-96bb-a55a0ebed7cf)
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/148433730/4b651215-984b-4ec2-bc14-46668f6baff5)
+
 # BACK VIEW
-![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/7be57c6f-0430-4a3a-9d4a-65673ab9c1ae)
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/148433730/5e1c1752-994c-4615-ae1e-eba7939afb46)
+
 # SIDE VIEW
-![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/7e1e750a-c3eb-4949-b79c-8ed76f7bc488)
-# MECHANISM
-![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/cd4c50f6-6acd-4753-b033-fa8cbb015412)
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/148433730/2403b7b6-0d7e-41bd-92c1-d8f64c24b880)
+
 
 ## SCREW
-![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/81eb4ba2-f895-4ff9-a3f7-f421225eb8ec)
-
-![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/0b4157d3-6b27-44de-8199-4b823311922c)
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/148433730/1a8b9620-3afa-4ddf-a22f-cfcf4872d6c4)
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/148433730/dbd2c36c-daed-4529-a22b-a19f6e31e979)
 
 ## NUT
-![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/a4372667-9392-4eb9-9d2d-1af75c03d2bd)
-![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/66e271d9-a655-457e-b6e8-9c7311b76703)
-![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/5fe0b4bd-8074-46c5-8bb1-b77ef37cfb4a)
-![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/b2afc5d1-570b-4cc3-9e7e-8fb1eecd4ee1)
-![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/145669346/256e700a-2881-44a7-bc05-7072d6541168)
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/148433730/608953da-1bfe-4000-b9fe-048a0639b912)
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/148433730/8268f447-68b8-45a3-bf61-1cc76b748b42)
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/148433730/a8faacc5-d767-4c19-8f13-9005e27b0254)
+![image](https://github.com/B-DIV-2023-2024-ODD/B7/assets/148433730/759a93fb-5b6a-49f9-b12c-6174a60d23be)
 
 
 # CIRCUIT DIAGRAM
