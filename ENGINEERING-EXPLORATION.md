@@ -8,7 +8,7 @@ based on environment and LPG leakage conditions
 |Sl.no |Question |Answer |Objective |Function |Constrains|
 |----|--------|------|----------|--------|----------|
 |1|The machine should be fixed or portable |The machine should be portable |yes | | |
-|2|what should be the size of the machine |dimensions:1ft *1ft *1ft | | |yes|
+|2|what should be the size of the machine |dimensions:30*15 | | |yes|
 |3|what kind of gasses should the machine detect |gases like LPG and fire fumes | |yes| |
 |4|The machine should be automatic or semiautomatic |Semiautomatic |yes| | |
 |5|what type of closing and opening system do you want | sliding windows | |yes| |
@@ -21,7 +21,7 @@ based on environment and LPG leakage conditions
 |12|any special features to add| the machine should notify after opening and closing| |yes| |
 |13|what should be the weight of the machine|2kgs| | |yes|
 |14|what type of data analyzing you want|i want analyzing environment data and i want LPG leakage analyzing data| |yes| |
-|15|what type of safty measure do you want | automatic window closure in emergency situations and ensuring adequate ventilation| |yes| |
+|15|what type of saftey measure do you want | automatic window closure in emergency situations and ensuring adequate ventilation| |yes| |
 ## 1.2 Basic survey and requirments
                table:2 observation from survey
 |Sl.no |observation from survey | requirments|
@@ -41,11 +41,11 @@ based on environment and LPG leakage conditions
 |3|machine should be budget friendly |
 |4|machine should be user friendly |
 |5|machine should be safe to use |
-|6|machine should be replacable |
+|6|machine should be replaceble |
 ## 2.1 Problem Definition 
-Design a semiautomatic which operates autonomously based on environmental and LPG leak conditions that can be used in house and is easy to maintain the machine should work for longer period of time it should be easy to use the model should be budget friendly and safe to use and parts of the machine should be replacable.
+Design a semiautomatic which operates autonomously based on environmental and LPG leak conditions that can be used in house and is easy to maintain the machine should work for longer period of time it should be easy to use the model should be budget friendly and safe to use and parts of the machine should be replaceble.
 ## 1.4 Identifying the Constraints
-            table:5 identifiying the constrains 
+            table:5 identifying the constrains 
 |SL NO| Constraints | 
 |-----|-------------|
 |1| Dimensions should be 60*60|
@@ -64,5 +64,5 @@ Design a semiautomatic which operates autonomously based on environmental and LP
 |2| opening\closing|
 |3| indication |
 ## 2.3 Problem Definition 
-Design a semiautomatic which operates autonomously based on environmental and LPG leak conditions that can be used in house and is easy to maintain the machine should work for longer period of time it should be easy to use the model should be budget friendly and safe to use and parts of the machine should be replacable.it should work long period of time and must be user friendly and should notify when the window is opening or closing it should be able to work with power supply of 5-12V and it should not exceed the dimension of 60*60 and it must light weight the budget should be within 3000.the device should sense any LPG leakage or any fire fumes the device should be operated during high temperatures the device should identify any obstacle through sensors and indicate user. the device must also must indicate user when nobody is at home. 
+Design a semiautomatic which operates autonomously based on environmental and LPG leak conditions that can be used in house and is easy to maintain the machine should work for longer period of time it should be easy to use the model should be user friendly and safe to use and parts of the machine should be replaceble.it should work long period of time and must be user friendly and should notify when the window is opening or closing it should be able to work with power supply of 5-12V and it should not exceed the dimension of 30*15 and it must   be light weight the budget should be within 3000.the device should sense any LPG leakage or any fire fumes the device should be operated during high temperatures the device should identify any obstacle through sensors and indicate user.  
 
